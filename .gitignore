@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Артефакты запуска
+*.sqlite3
+*.sqlite3-journal
+
+# Matplotlib / ОС
+.DS_Store
+Thumbs.db
+
+# Тесты / покрытие (если появятся)
+.pytest_cache/
+.coverage
+htmlcov/
